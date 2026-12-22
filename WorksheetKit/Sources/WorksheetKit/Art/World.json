@@ -1,0 +1,1646 @@
+{
+ "version": 2,
+ "topics": [
+  "动物伙伴",
+  "食物从哪来",
+  "身体与衣物",
+  "学校与测量",
+  "天气和水",
+  "交通和地图",
+  "生命与环境",
+  "声光与机械",
+  "地球和太空"
+ ],
+ "cards": [
+  {
+   "id": "world001",
+   "level": 0,
+   "icon": "🐶",
+   "fact": "小狗能用鼻子分辨不同的气味。",
+   "terms": {
+    "en": "dog",
+    "zh": "小狗",
+    "ja": "いぬ",
+    "es": "perro",
+    "fr": "chien",
+    "de": "Hund",
+    "ko": "개"
+   }
+  },
+  {
+   "id": "world002",
+   "level": 0,
+   "icon": "🐱",
+   "fact": "猫的胡须能帮助它感知身边的物体。",
+   "terms": {
+    "en": "cat",
+    "zh": "小猫",
+    "ja": "ねこ",
+    "es": "gato",
+    "fr": "chat",
+    "de": "Katze",
+    "ko": "고양이"
+   }
+  },
+  {
+   "id": "world003",
+   "level": 0,
+   "icon": "🐰",
+   "fact": "兔子的长耳朵可以转向声音传来的方向。",
+   "terms": {
+    "en": "rabbit",
+    "zh": "兔子",
+    "ja": "うさぎ",
+    "es": "conejo",
+    "fr": "lapin",
+    "de": "Kaninchen",
+    "ko": "토끼"
+   }
+  },
+  {
+   "id": "world004",
+   "level": 0,
+   "icon": "🐘",
+   "fact": "大象能用长鼻子抓起食物。",
+   "terms": {
+    "en": "elephant",
+    "zh": "大象",
+    "ja": "ぞう",
+    "es": "elefante",
+    "fr": "éléphant",
+    "de": "Elefant",
+    "ko": "코끼리"
+   }
+  },
+  {
+   "id": "world005",
+   "level": 0,
+   "icon": "🐤",
+   "fact": "小鸡从鸡蛋里孵出来。",
+   "terms": {
+    "en": "chick",
+    "zh": "小鸡",
+    "ja": "ひよこ",
+    "es": "pollito",
+    "fr": "poussin",
+    "de": "Küken",
+    "ko": "병아리"
+   }
+  },
+  {
+   "id": "world006",
+   "level": 0,
+   "icon": "🦆",
+   "fact": "鸭子脚趾之间有蹼，划水时像小船桨。",
+   "terms": {
+    "en": "duck",
+    "zh": "鸭子",
+    "ja": "あひる",
+    "es": "pato",
+    "fr": "canard",
+    "de": "Ente",
+    "ko": "오리"
+   }
+  },
+  {
+   "id": "world007",
+   "level": 0,
+   "icon": "🐟",
+   "fact": "大多数鱼用鳃从水中获取氧气。",
+   "terms": {
+    "en": "fish",
+    "zh": "鱼",
+    "ja": "さかな",
+    "es": "pez",
+    "fr": "poisson",
+    "de": "Fisch",
+    "ko": "물고기"
+   }
+  },
+  {
+   "id": "world008",
+   "level": 0,
+   "icon": "🐸",
+   "fact": "许多青蛙小时候是蝌蚪。",
+   "terms": {
+    "en": "frog",
+    "zh": "青蛙",
+    "ja": "かえる",
+    "es": "rana",
+    "fr": "grenouille",
+    "de": "Frosch",
+    "ko": "개구리"
+   }
+  },
+  {
+   "id": "world009",
+   "level": 0,
+   "icon": "🐌",
+   "fact": "蜗牛背上的壳会随身体一起长大。",
+   "terms": {
+    "en": "snail",
+    "zh": "蜗牛",
+    "ja": "かたつむり",
+    "es": "caracol",
+    "fr": "escargot",
+    "de": "Schnecke",
+    "ko": "달팽이"
+   }
+  },
+  {
+   "id": "world010",
+   "level": 0,
+   "icon": "🦋",
+   "fact": "蝴蝶小时候是毛毛虫。",
+   "terms": {
+    "en": "butterfly",
+    "zh": "蝴蝶",
+    "ja": "ちょう",
+    "es": "mariposa",
+    "fr": "papillon",
+    "de": "Schmetterling",
+    "ko": "나비"
+   }
+  },
+  {
+   "id": "world011",
+   "level": 0,
+   "icon": "🐝",
+   "fact": "蜜蜂访花时能帮植物传递花粉。",
+   "terms": {
+    "en": "bee",
+    "zh": "蜜蜂",
+    "ja": "みつばち",
+    "es": "abeja",
+    "fr": "abeille",
+    "de": "Biene",
+    "ko": "벌"
+   }
+  },
+  {
+   "id": "world012",
+   "level": 0,
+   "icon": "🐢",
+   "fact": "龟壳是乌龟身体的一部分。",
+   "terms": {
+    "en": "turtle",
+    "zh": "乌龟",
+    "ja": "かめ",
+    "es": "tortuga",
+    "fr": "tortue",
+    "de": "Schildkröte",
+    "ko": "거북이"
+   }
+  },
+  {
+   "id": "world013",
+   "level": 1,
+   "icon": "🍎",
+   "fact": "切开苹果，会看到果核里藏着种子。",
+   "terms": {
+    "en": "apple",
+    "zh": "苹果",
+    "ja": "りんご",
+    "es": "manzana",
+    "fr": "pomme",
+    "de": "Apfel",
+    "ko": "사과"
+   }
+  },
+  {
+   "id": "world014",
+   "level": 1,
+   "icon": "🍌",
+   "fact": "香蕉植株看起来像树，其实是大型草本植物。",
+   "terms": {
+    "en": "banana",
+    "zh": "香蕉",
+    "ja": "ばなな",
+    "es": "plátano",
+    "fr": "banane",
+    "de": "Banane",
+    "ko": "바나나"
+   }
+  },
+  {
+   "id": "world015",
+   "level": 1,
+   "icon": "🥕",
+   "fact": "平时吃的胡萝卜主要是根。",
+   "terms": {
+    "en": "carrot",
+    "zh": "胡萝卜",
+    "ja": "にんじん",
+    "es": "zanahoria",
+    "fr": "carotte",
+    "de": "Karotte",
+    "ko": "당근"
+   }
+  },
+  {
+   "id": "world016",
+   "level": 1,
+   "icon": "🌽",
+   "fact": "玉米棒上有许多排列成行的籽粒。",
+   "terms": {
+    "en": "corn",
+    "zh": "玉米",
+    "ja": "とうもろこし",
+    "es": "maíz",
+    "fr": "maïs",
+    "de": "Mais",
+    "ko": "옥수수"
+   }
+  },
+  {
+   "id": "world017",
+   "level": 1,
+   "icon": "🍇",
+   "fact": "一串葡萄由许多小果实组成。",
+   "terms": {
+    "en": "grape",
+    "zh": "葡萄",
+    "ja": "ぶどう",
+    "es": "uva",
+    "fr": "raisin",
+    "de": "Traube",
+    "ko": "포도"
+   }
+  },
+  {
+   "id": "world018",
+   "level": 1,
+   "icon": "🍉",
+   "fact": "西瓜的果肉里含有很多水。",
+   "terms": {
+    "en": "watermelon",
+    "zh": "西瓜",
+    "ja": "すいか",
+    "es": "sandía",
+    "fr": "pastèque",
+    "de": "Wassermelone",
+    "ko": "수박"
+   }
+  },
+  {
+   "id": "world019",
+   "level": 1,
+   "icon": "🍋",
+   "fact": "柠檬里的柠檬酸让它尝起来酸酸的。",
+   "terms": {
+    "en": "lemon",
+    "zh": "柠檬",
+    "ja": "れもん",
+    "es": "limón",
+    "fr": "citron",
+    "de": "Zitrone",
+    "ko": "레몬"
+   }
+  },
+  {
+   "id": "world020",
+   "level": 1,
+   "icon": "🍓",
+   "fact": "草莓表面的小点才是它的一颗颗小果实。",
+   "terms": {
+    "en": "strawberry",
+    "zh": "草莓",
+    "ja": "いちご",
+    "es": "fresa",
+    "fr": "fraise",
+    "de": "Erdbeere",
+    "ko": "딸기"
+   }
+  },
+  {
+   "id": "world021",
+   "level": 1,
+   "icon": "🥔",
+   "fact": "土豆是长在地下的块茎。",
+   "terms": {
+    "en": "potato",
+    "zh": "土豆",
+    "ja": "じゃがいも",
+    "es": "patata",
+    "fr": "pomme de terre",
+    "de": "Kartoffel",
+    "ko": "감자",
+    "es-MX": "papa"
+   }
+  },
+  {
+   "id": "world022",
+   "level": 1,
+   "icon": "🍅",
+   "fact": "番茄是由花发育而来的果实。",
+   "terms": {
+    "en": "tomato",
+    "zh": "番茄",
+    "ja": "とまと",
+    "es": "tomate",
+    "fr": "tomate",
+    "de": "Tomate",
+    "ko": "토마토"
+   }
+  },
+  {
+   "id": "world023",
+   "level": 1,
+   "icon": "🥒",
+   "fact": "黄瓜藤会用卷须攀住支架。",
+   "terms": {
+    "en": "cucumber",
+    "zh": "黄瓜",
+    "ja": "きゅうり",
+    "es": "pepino",
+    "fr": "concombre",
+    "de": "Gurke",
+    "ko": "오이"
+   }
+  },
+  {
+   "id": "world024",
+   "level": 1,
+   "icon": "🍚",
+   "fact": "稻谷去掉外壳再加工，可以得到大米。",
+   "terms": {
+    "en": "rice",
+    "zh": "米饭",
+    "ja": "ごはん",
+    "es": "arroz",
+    "fr": "riz",
+    "de": "Reis",
+    "ko": "쌀"
+   }
+  },
+  {
+   "id": "world025",
+   "level": 2,
+   "icon": "👀",
+   "fact": "两只眼睛从略有不同的位置看东西。",
+   "terms": {
+    "en": "eyes",
+    "zh": "眼睛",
+    "ja": "め",
+    "es": "ojos",
+    "fr": "yeux",
+    "de": "Augen",
+    "ko": "눈"
+   }
+  },
+  {
+   "id": "world026",
+   "level": 2,
+   "icon": "👂",
+   "fact": "外耳能帮助收集声音。",
+   "terms": {
+    "en": "ear",
+    "zh": "耳朵",
+    "ja": "みみ",
+    "es": "oreja",
+    "fr": "oreille",
+    "de": "Ohr",
+    "ko": "귀"
+   }
+  },
+  {
+   "id": "world027",
+   "level": 2,
+   "icon": "👃",
+   "fact": "鼻子能帮助我们闻到气味。",
+   "terms": {
+    "en": "nose",
+    "zh": "鼻子",
+    "ja": "はな",
+    "es": "nariz",
+    "fr": "nez",
+    "de": "Nase",
+    "ko": "코"
+   }
+  },
+  {
+   "id": "world028",
+   "level": 2,
+   "icon": "👅",
+   "fact": "舌头上的味蕾帮助我们尝出味道。",
+   "terms": {
+    "en": "tongue",
+    "zh": "舌头",
+    "ja": "した",
+    "es": "lengua",
+    "fr": "langue",
+    "de": "Zunge",
+    "ko": "혀"
+   }
+  },
+  {
+   "id": "world029",
+   "level": 2,
+   "icon": "🦷",
+   "fact": "门牙适合切断食物，后面的臼齿适合磨碎食物。",
+   "terms": {
+    "en": "tooth",
+    "zh": "牙齿",
+    "ja": "は",
+    "es": "diente",
+    "fr": "dent",
+    "de": "Zahn",
+    "ko": "이"
+   }
+  },
+  {
+   "id": "world030",
+   "level": 2,
+   "icon": "✋",
+   "fact": "手指的弯曲需要关节和肌肉一起工作。",
+   "terms": {
+    "en": "hand",
+    "zh": "手",
+    "ja": "て",
+    "es": "mano",
+    "fr": "main",
+    "de": "Hand",
+    "ko": "손"
+   }
+  },
+  {
+   "id": "world031",
+   "level": 2,
+   "icon": "🦶",
+   "fact": "脚趾能帮助身体保持平衡。",
+   "terms": {
+    "en": "foot",
+    "zh": "脚",
+    "ja": "あし",
+    "es": "pie",
+    "fr": "pied",
+    "de": "Fuß",
+    "ko": "발"
+   }
+  },
+  {
+   "id": "world032",
+   "level": 2,
+   "icon": "🧦",
+   "fact": "袜子通常由许多互相套住的线圈组成。",
+   "terms": {
+    "en": "socks",
+    "zh": "袜子",
+    "ja": "くつした",
+    "es": "calcetines",
+    "fr": "chaussettes",
+    "de": "Socken",
+    "ko": "양말"
+   }
+  },
+  {
+   "id": "world033",
+   "level": 2,
+   "icon": "👕",
+   "fact": "棉质衣服的纤维来自棉花。",
+   "terms": {
+    "en": "T-shirt",
+    "zh": "短袖衫",
+    "ja": "ティーシャツ",
+    "es": "camiseta",
+    "fr": "tee-shirt",
+    "de": "T-Shirt",
+    "ko": "티셔츠"
+   }
+  },
+  {
+   "id": "world034",
+   "level": 2,
+   "icon": "🧤",
+   "fact": "毛线手套里的空气能减慢热量散失。",
+   "terms": {
+    "en": "gloves",
+    "zh": "手套",
+    "ja": "てぶくろ",
+    "es": "guantes",
+    "fr": "gants",
+    "de": "Handschuhe",
+    "ko": "장갑"
+   }
+  },
+  {
+   "id": "world035",
+   "level": 2,
+   "icon": "👓",
+   "fact": "镜片能改变光线前进的方向。",
+   "terms": {
+    "en": "glasses",
+    "zh": "眼镜",
+    "ja": "めがね",
+    "es": "gafas",
+    "fr": "lunettes",
+    "de": "Brille",
+    "ko": "안경",
+    "es-MX": "lentes"
+   }
+  },
+  {
+   "id": "world036",
+   "level": 2,
+   "icon": "👟",
+   "fact": "鞋底的花纹有助于增加抓地力。",
+   "terms": {
+    "en": "sneakers",
+    "zh": "运动鞋",
+    "ja": "スニーカー",
+    "es": "zapatillas",
+    "fr": "baskets",
+    "de": "Turnschuhe",
+    "ko": "운동화",
+    "en-GB": "trainers"
+   }
+  },
+  {
+   "id": "world037",
+   "level": 3,
+   "icon": "✏️",
+   "fact": "普通铅笔芯主要用石墨和黏土制成。",
+   "terms": {
+    "en": "pencil",
+    "zh": "铅笔",
+    "ja": "えんぴつ",
+    "es": "lápiz",
+    "fr": "crayon",
+    "de": "Bleistift",
+    "ko": "연필"
+   }
+  },
+  {
+   "id": "world038",
+   "level": 3,
+   "icon": "📏",
+   "fact": "用直尺量长度，注意零刻度的位置。",
+   "terms": {
+    "en": "ruler",
+    "zh": "直尺",
+    "ja": "ものさし",
+    "es": "regla",
+    "fr": "règle",
+    "de": "Lineal",
+    "ko": "자"
+   }
+  },
+  {
+   "id": "world039",
+   "level": 3,
+   "icon": "📕",
+   "fact": "目录能帮助我们快些找到想看的章节。",
+   "terms": {
+    "en": "book",
+    "zh": "书",
+    "ja": "ほん",
+    "es": "libro",
+    "fr": "livre",
+    "de": "Buch",
+    "ko": "책"
+   }
+  },
+  {
+   "id": "world040",
+   "level": 3,
+   "icon": "🕰️",
+   "fact": "普通时钟的分针转一圈是一小时。",
+   "terms": {
+    "en": "clock",
+    "zh": "时钟",
+    "ja": "とけい",
+    "es": "reloj",
+    "fr": "horloge",
+    "de": "Uhr",
+    "ko": "시계"
+   }
+  },
+  {
+   "id": "world041",
+   "level": 3,
+   "icon": "📅",
+   "fact": "一周有七天，月份的天数却各不相同。",
+   "terms": {
+    "en": "calendar",
+    "zh": "日历",
+    "ja": "カレンダー",
+    "es": "calendario",
+    "fr": "calendrier",
+    "de": "Kalender",
+    "ko": "달력"
+   }
+  },
+  {
+   "id": "world042",
+   "level": 3,
+   "icon": "✂️",
+   "fact": "剪刀的两片刀刃围绕中间的轴转动。",
+   "terms": {
+    "en": "scissors",
+    "zh": "剪刀",
+    "ja": "はさみ",
+    "es": "tijeras",
+    "fr": "ciseaux",
+    "de": "Schere",
+    "ko": "가위"
+   }
+  },
+  {
+   "id": "world043",
+   "level": 3,
+   "icon": "🎨",
+   "fact": "物体反射到眼睛里的光会影响我们看到的颜色。",
+   "terms": {
+    "en": "color",
+    "zh": "颜色",
+    "ja": "いろ",
+    "es": "color",
+    "fr": "couleur",
+    "de": "Farbe",
+    "ko": "색깔",
+    "en-GB": "colour"
+   }
+  },
+  {
+   "id": "world044",
+   "level": 3,
+   "icon": "🧲",
+   "fact": "磁铁能吸住铁制品，通常吸不住木头。",
+   "terms": {
+    "en": "magnet",
+    "zh": "磁铁",
+    "ja": "じしゃく",
+    "es": "imán",
+    "fr": "aimant",
+    "de": "Magnet",
+    "ko": "자석"
+   }
+  },
+  {
+   "id": "world045",
+   "level": 3,
+   "icon": "🔍",
+   "fact": "放大镜靠近小字时，字看起来会变大。",
+   "terms": {
+    "en": "magnifying glass",
+    "zh": "放大镜",
+    "ja": "むしめがね",
+    "es": "lupa",
+    "fr": "loupe",
+    "de": "Lupe",
+    "ko": "돋보기"
+   }
+  },
+  {
+   "id": "world046",
+   "level": 3,
+   "icon": "🎒",
+   "fact": "宽肩带把重量分散在更大的接触面上。",
+   "terms": {
+    "en": "schoolbag",
+    "zh": "书包",
+    "ja": "ランドセル",
+    "es": "mochila",
+    "fr": "cartable",
+    "de": "Schulranzen",
+    "ko": "책가방"
+   }
+  },
+  {
+   "id": "world047",
+   "level": 3,
+   "icon": "📝",
+   "fact": "许多纸由植物纤维交织而成。",
+   "terms": {
+    "en": "paper",
+    "zh": "纸",
+    "ja": "かみ",
+    "es": "papel",
+    "fr": "papier",
+    "de": "Papier",
+    "ko": "종이"
+   }
+  },
+  {
+   "id": "world048",
+   "level": 3,
+   "icon": "⚽",
+   "fact": "充气的球撞到地面会变形，恢复形状时又能弹起。",
+   "terms": {
+    "en": "soccer ball",
+    "zh": "足球",
+    "ja": "サッカーボール",
+    "es": "balón de fútbol",
+    "fr": "ballon de football",
+    "de": "Fußball",
+    "ko": "축구공",
+    "en-GB": "football"
+   }
+  },
+  {
+   "id": "world049",
+   "level": 4,
+   "icon": "☀️",
+   "fact": "太阳是一颗会自己发光的恒星。",
+   "terms": {
+    "en": "sun",
+    "zh": "太阳",
+    "ja": "たいよう",
+    "es": "sol",
+    "fr": "soleil",
+    "de": "Sonne",
+    "ko": "해"
+   }
+  },
+  {
+   "id": "world050",
+   "level": 4,
+   "icon": "🌕",
+   "fact": "我们看见的月光主要是月球反射的阳光。",
+   "terms": {
+    "en": "moon",
+    "zh": "月亮",
+    "ja": "つき",
+    "es": "luna",
+    "fr": "lune",
+    "de": "Mond",
+    "ko": "달"
+   }
+  },
+  {
+   "id": "world051",
+   "level": 4,
+   "icon": "☁️",
+   "fact": "云由许多小水滴或小冰晶组成。",
+   "terms": {
+    "en": "cloud",
+    "zh": "云",
+    "ja": "くも",
+    "es": "nube",
+    "fr": "nuage",
+    "de": "Wolke",
+    "ko": "구름"
+   }
+  },
+  {
+   "id": "world052",
+   "level": 4,
+   "icon": "🌧️",
+   "fact": "云里的水滴长大后可能落下来形成雨。",
+   "terms": {
+    "en": "rain",
+    "zh": "雨",
+    "ja": "あめ",
+    "es": "lluvia",
+    "fr": "pluie",
+    "de": "Regen",
+    "ko": "비"
+   }
+  },
+  {
+   "id": "world053",
+   "level": 4,
+   "icon": "❄️",
+   "fact": "雪花是冰晶，常见六角形的结构。",
+   "terms": {
+    "en": "snowflake",
+    "zh": "雪花",
+    "ja": "ゆきのけっしょう",
+    "es": "copo de nieve",
+    "fr": "flocon de neige",
+    "de": "Schneeflocke",
+    "ko": "눈송이"
+   }
+  },
+  {
+   "id": "world054",
+   "level": 4,
+   "icon": "🌈",
+   "fact": "阳光进入雨滴时会分成不同的颜色。",
+   "terms": {
+    "en": "rainbow",
+    "zh": "彩虹",
+    "ja": "にじ",
+    "es": "arcoíris",
+    "fr": "arc-en-ciel",
+    "de": "Regenbogen",
+    "ko": "무지개"
+   }
+  },
+  {
+   "id": "world055",
+   "level": 4,
+   "icon": "💨",
+   "fact": "流动的空气形成风。",
+   "terms": {
+    "en": "wind",
+    "zh": "风",
+    "ja": "かぜ",
+    "es": "viento",
+    "fr": "vent",
+    "de": "Wind",
+    "ko": "바람"
+   }
+  },
+  {
+   "id": "world056",
+   "level": 4,
+   "icon": "🌊",
+   "fact": "海面上的波浪有许多是风吹出来的。",
+   "terms": {
+    "en": "wave",
+    "zh": "海浪",
+    "ja": "なみ",
+    "es": "ola",
+    "fr": "vague",
+    "de": "Welle",
+    "ko": "파도"
+   }
+  },
+  {
+   "id": "world057",
+   "level": 4,
+   "icon": "🧊",
+   "fact": "冰是固态的水。",
+   "terms": {
+    "en": "ice",
+    "zh": "冰",
+    "ja": "こおり",
+    "es": "hielo",
+    "fr": "glace",
+    "de": "Eis",
+    "ko": "얼음"
+   }
+  },
+  {
+   "id": "world058",
+   "level": 4,
+   "icon": "💧",
+   "fact": "水蒸气在较凉的草叶等表面凝结成小水滴，可以形成露水。",
+   "terms": {
+    "en": "dew",
+    "zh": "露水",
+    "ja": "つゆ",
+    "es": "rocío",
+    "fr": "rosée",
+    "de": "Tau",
+    "ko": "이슬"
+   }
+  },
+  {
+   "id": "world059",
+   "level": 4,
+   "icon": "⚡",
+   "fact": "光比声音传播得快，所以常常先看见闪电，后听见雷声。",
+   "terms": {
+    "en": "lightning",
+    "zh": "闪电",
+    "ja": "いなずま",
+    "es": "relámpago",
+    "fr": "éclair",
+    "de": "Blitz",
+    "ko": "번개"
+   }
+  },
+  {
+   "id": "world060",
+   "level": 4,
+   "icon": "🌡️",
+   "fact": "温度计用刻度或数字表示温度。",
+   "terms": {
+    "en": "thermometer",
+    "zh": "温度计",
+    "ja": "おんどけい",
+    "es": "termómetro",
+    "fr": "thermomètre",
+    "de": "Thermometer",
+    "ko": "온도계"
+   }
+  },
+  {
+   "id": "world061",
+   "level": 5,
+   "icon": "🚲",
+   "fact": "许多自行车用链条把踩踏的力量传到后轮。",
+   "terms": {
+    "en": "bicycle",
+    "zh": "自行车",
+    "ja": "じてんしゃ",
+    "es": "bicicleta",
+    "fr": "vélo",
+    "de": "Fahrrad",
+    "ko": "자전거"
+   }
+  },
+  {
+   "id": "world062",
+   "level": 5,
+   "icon": "🚌",
+   "fact": "公交线路图用站名和线条表示行车顺序。",
+   "terms": {
+    "en": "bus",
+    "zh": "公共汽车",
+    "ja": "バス",
+    "es": "autobús",
+    "fr": "bus",
+    "de": "Bus",
+    "ko": "버스"
+   }
+  },
+  {
+   "id": "world063",
+   "level": 5,
+   "icon": "🚆",
+   "fact": "火车的车轮沿着轨道滚动。",
+   "terms": {
+    "en": "train",
+    "zh": "火车",
+    "ja": "でんしゃ",
+    "es": "tren",
+    "fr": "train",
+    "de": "Zug",
+    "ko": "기차"
+   }
+  },
+  {
+   "id": "world064",
+   "level": 5,
+   "icon": "✈️",
+   "fact": "机翼与空气相互作用产生升力。",
+   "terms": {
+    "en": "airplane",
+    "zh": "飞机",
+    "ja": "ひこうき",
+    "es": "avión",
+    "fr": "avion",
+    "de": "Flugzeug",
+    "ko": "비행기",
+    "en-GB": "aeroplane"
+   }
+  },
+  {
+   "id": "world065",
+   "level": 5,
+   "icon": "⛵",
+   "fact": "帆船可以借助风力前进。",
+   "terms": {
+    "en": "sailboat",
+    "zh": "帆船",
+    "ja": "ヨット",
+    "es": "velero",
+    "fr": "voilier",
+    "de": "Segelboot",
+    "ko": "돛단배"
+   }
+  },
+  {
+   "id": "world066",
+   "level": 5,
+   "icon": "🚦",
+   "fact": "信号灯用不同颜色和图形传递信息。",
+   "terms": {
+    "en": "traffic light",
+    "zh": "交通信号灯",
+    "ja": "しんごうき",
+    "es": "semáforo",
+    "fr": "feu de circulation",
+    "de": "Ampel",
+    "ko": "신호등"
+   }
+  },
+  {
+   "id": "world067",
+   "level": 5,
+   "icon": "🌉",
+   "fact": "桥面承受的重量会传到支座和地基。",
+   "terms": {
+    "en": "bridge",
+    "zh": "桥梁",
+    "ja": "はし",
+    "es": "puente",
+    "fr": "pont",
+    "de": "Brücke",
+    "ko": "다리"
+   }
+  },
+  {
+   "id": "world068",
+   "level": 5,
+   "icon": "🗺️",
+   "fact": "地图的图例解释各种符号代表什么。",
+   "terms": {
+    "en": "map",
+    "zh": "地图",
+    "ja": "ちず",
+    "es": "mapa",
+    "fr": "carte",
+    "de": "Karte",
+    "ko": "지도"
+   }
+  },
+  {
+   "id": "world069",
+   "level": 5,
+   "icon": "🧭",
+   "fact": "指南针的磁针会沿当地磁场的方向排列。",
+   "terms": {
+    "en": "compass",
+    "zh": "指南针",
+    "ja": "ほういじしん",
+    "es": "brújula",
+    "fr": "boussole",
+    "de": "Kompass",
+    "ko": "나침반"
+   }
+  },
+  {
+   "id": "world070",
+   "level": 5,
+   "icon": "🚇",
+   "fact": "地铁线路图为了方便阅读，站间距离不一定按比例画。",
+   "terms": {
+    "en": "subway",
+    "zh": "地铁",
+    "ja": "ちかてつ",
+    "es": "metro",
+    "fr": "métro",
+    "de": "U-Bahn",
+    "ko": "지하철",
+    "en-GB": "underground"
+   }
+  },
+  {
+   "id": "world071",
+   "level": 5,
+   "icon": "🚚",
+   "fact": "货运时常用千克和吨来记录货物的质量。",
+   "terms": {
+    "en": "truck",
+    "zh": "卡车",
+    "ja": "トラック",
+    "es": "camión",
+    "fr": "camion",
+    "de": "Lastwagen",
+    "ko": "트럭",
+    "en-GB": "lorry"
+   }
+  },
+  {
+   "id": "world072",
+   "level": 5,
+   "icon": "🛗",
+   "fact": "许多电梯用配重来平衡一部分重量。",
+   "terms": {
+    "en": "elevator",
+    "zh": "电梯",
+    "ja": "エレベーター",
+    "es": "ascensor",
+    "fr": "ascenseur",
+    "de": "Aufzug",
+    "ko": "엘리베이터",
+    "en-GB": "lift"
+   }
+  },
+  {
+   "id": "world073",
+   "level": 6,
+   "icon": "🌱",
+   "fact": "种子萌发时，通常先长出幼根。",
+   "terms": {
+    "en": "seedling",
+    "zh": "幼苗",
+    "ja": "なえ",
+    "es": "plántula",
+    "fr": "plantule",
+    "de": "Keimling",
+    "ko": "새싹"
+   }
+  },
+  {
+   "id": "world074",
+   "level": 6,
+   "icon": "🌻",
+   "fact": "向日葵的大花盘由许多小花组成。",
+   "terms": {
+    "en": "sunflower",
+    "zh": "向日葵",
+    "ja": "ひまわり",
+    "es": "girasol",
+    "fr": "tournesol",
+    "de": "Sonnenblume",
+    "ko": "해바라기"
+   }
+  },
+  {
+   "id": "world075",
+   "level": 6,
+   "icon": "🍂",
+   "fact": "落叶经分解后，一些养分会回到土壤中。",
+   "terms": {
+    "en": "fallen leaf",
+    "zh": "落叶",
+    "ja": "おちば",
+    "es": "hoja caída",
+    "fr": "feuille morte",
+    "de": "Herbstblatt",
+    "ko": "낙엽"
+   }
+  },
+  {
+   "id": "world076",
+   "level": 6,
+   "icon": "🌵",
+   "fact": "许多仙人掌用肥厚的茎储存水分。",
+   "terms": {
+    "en": "cactus",
+    "zh": "仙人掌",
+    "ja": "サボテン",
+    "es": "cactus",
+    "fr": "cactus",
+    "de": "Kaktus",
+    "ko": "선인장"
+   }
+  },
+  {
+   "id": "world077",
+   "level": 6,
+   "icon": "🍄",
+   "fact": "蘑菇是某些真菌的繁殖结构。",
+   "terms": {
+    "en": "mushroom",
+    "zh": "蘑菇",
+    "ja": "きのこ",
+    "es": "seta",
+    "fr": "champignon",
+    "de": "Pilz",
+    "ko": "버섯"
+   }
+  },
+  {
+   "id": "world078",
+   "level": 6,
+   "icon": "🪸",
+   "fact": "许多珊瑚由大量小小的珊瑚虫组成。",
+   "terms": {
+    "en": "coral",
+    "zh": "珊瑚",
+    "ja": "サンゴ",
+    "es": "coral",
+    "fr": "corail",
+    "de": "Koralle",
+    "ko": "산호"
+   }
+  },
+  {
+   "id": "world079",
+   "level": 6,
+   "icon": "🐋",
+   "fact": "鲸是哺乳动物，用肺呼吸。",
+   "terms": {
+    "en": "whale",
+    "zh": "鲸",
+    "ja": "くじら",
+    "es": "ballena",
+    "fr": "baleine",
+    "de": "Wal",
+    "ko": "고래"
+   }
+  },
+  {
+   "id": "world080",
+   "level": 6,
+   "icon": "🐙",
+   "fact": "章鱼的八条腕上长有吸盘。",
+   "terms": {
+    "en": "octopus",
+    "zh": "章鱼",
+    "ja": "たこ",
+    "es": "pulpo",
+    "fr": "poulpe",
+    "de": "Krake",
+    "ko": "문어"
+   }
+  },
+  {
+   "id": "world081",
+   "level": 6,
+   "icon": "🦇",
+   "fact": "许多蝙蝠能通过声音的回声判断物体位置。",
+   "terms": {
+    "en": "bat",
+    "zh": "蝙蝠",
+    "ja": "こうもり",
+    "es": "murciélago",
+    "fr": "chauve-souris",
+    "de": "Fledermaus",
+    "ko": "박쥐"
+   }
+  },
+  {
+   "id": "world082",
+   "level": 6,
+   "icon": "🕸️",
+   "fact": "蜘蛛用身体产生的丝织网。",
+   "terms": {
+    "en": "spider web",
+    "zh": "蜘蛛网",
+    "ja": "くものす",
+    "es": "telaraña",
+    "fr": "toile d’araignée",
+    "de": "Spinnennetz",
+    "ko": "거미줄"
+   }
+  },
+  {
+   "id": "world083",
+   "level": 6,
+   "icon": "🐧",
+   "fact": "企鹅的翅膀适合在水中划动。",
+   "terms": {
+    "en": "penguin",
+    "zh": "企鹅",
+    "ja": "ペンギン",
+    "es": "pingüino",
+    "fr": "manchot",
+    "de": "Pinguin",
+    "ko": "펭귄"
+   }
+  },
+  {
+   "id": "world084",
+   "level": 6,
+   "icon": "🦎",
+   "fact": "部分蜥蜴能在失去尾巴后再长出新尾巴。",
+   "terms": {
+    "en": "lizard",
+    "zh": "蜥蜴",
+    "ja": "とかげ",
+    "es": "lagarto",
+    "fr": "lézard",
+    "de": "Eidechse",
+    "ko": "도마뱀"
+   }
+  },
+  {
+   "id": "world085",
+   "level": 7,
+   "icon": "🔋",
+   "fact": "电池能把化学能转化为电能。",
+   "terms": {
+    "en": "battery",
+    "zh": "电池",
+    "ja": "でんち",
+    "es": "batería",
+    "fr": "pile",
+    "de": "Batterie",
+    "ko": "건전지"
+   }
+  },
+  {
+   "id": "world086",
+   "level": 7,
+   "icon": "💡",
+   "fact": "灯泡把电能转化成光，也会产生热。",
+   "terms": {
+    "en": "light bulb",
+    "zh": "灯泡",
+    "ja": "でんきゅう",
+    "es": "bombilla",
+    "fr": "ampoule",
+    "de": "Glühbirne",
+    "ko": "전구"
+   }
+  },
+  {
+   "id": "world087",
+   "level": 7,
+   "icon": "⚙️",
+   "fact": "两个直接啮合的外齿轮转动方向相反。",
+   "terms": {
+    "en": "gear",
+    "zh": "齿轮",
+    "ja": "はぐるま",
+    "es": "engranaje",
+    "fr": "engrenage",
+    "de": "Zahnrad",
+    "ko": "톱니바퀴"
+   }
+  },
+  {
+   "id": "world088",
+   "level": 7,
+   "icon": "🔭",
+   "fact": "天文望远镜能收集远处天体发出的微弱光线。",
+   "terms": {
+    "en": "telescope",
+    "zh": "望远镜",
+    "ja": "ぼうえんきょう",
+    "es": "telescopio",
+    "fr": "télescope",
+    "de": "Teleskop",
+    "ko": "망원경"
+   }
+  },
+  {
+   "id": "world089",
+   "level": 7,
+   "icon": "🔬",
+   "fact": "光学显微镜用透镜帮助我们观察细小结构。",
+   "terms": {
+    "en": "microscope",
+    "zh": "显微镜",
+    "ja": "けんびきょう",
+    "es": "microscopio",
+    "fr": "microscope",
+    "de": "Mikroskop",
+    "ko": "현미경"
+   }
+  },
+  {
+   "id": "world090",
+   "level": 7,
+   "icon": "🪞",
+   "fact": "平面镜通过反射光线成像。",
+   "terms": {
+    "en": "mirror",
+    "zh": "镜子",
+    "ja": "かがみ",
+    "es": "espejo",
+    "fr": "miroir",
+    "de": "Spiegel",
+    "ko": "거울"
+   }
+  },
+  {
+   "id": "world091",
+   "level": 7,
+   "icon": "🎸",
+   "fact": "拨动琴弦引起振动，振动会产生声音。",
+   "terms": {
+    "en": "guitar",
+    "zh": "吉他",
+    "ja": "ギター",
+    "es": "guitarra",
+    "fr": "guitare",
+    "de": "Gitarre",
+    "ko": "기타"
+   }
+  },
+  {
+   "id": "world092",
+   "level": 7,
+   "icon": "🔊",
+   "fact": "扬声器中的振膜推动空气产生声波。",
+   "terms": {
+    "en": "speaker",
+    "zh": "扬声器",
+    "ja": "スピーカー",
+    "es": "altavoz",
+    "fr": "haut-parleur",
+    "de": "Lautsprecher",
+    "ko": "스피커"
+   }
+  },
+  {
+   "id": "world093",
+   "level": 7,
+   "icon": "🧮",
+   "fact": "算盘用不同的位置表示个位、十位和更高的数位。",
+   "terms": {
+    "en": "abacus",
+    "zh": "算盘",
+    "ja": "そろばん",
+    "es": "ábaco",
+    "fr": "boulier",
+    "de": "Abakus",
+    "ko": "주판"
+   }
+  },
+  {
+   "id": "world094",
+   "level": 7,
+   "icon": "⏳",
+   "fact": "沙漏靠沙粒通过狭窄开口来计量一段时间。",
+   "terms": {
+    "en": "hourglass",
+    "zh": "沙漏",
+    "ja": "すなどけい",
+    "es": "reloj de arena",
+    "fr": "sablier",
+    "de": "Sanduhr",
+    "ko": "모래시계"
+   }
+  },
+  {
+   "id": "world095",
+   "level": 7,
+   "icon": "💻",
+   "fact": "计算机可以用零和一表示信息。",
+   "terms": {
+    "en": "computer",
+    "zh": "电脑",
+    "ja": "コンピューター",
+    "es": "ordenador",
+    "fr": "ordinateur",
+    "de": "Computer",
+    "ko": "컴퓨터",
+    "es-MX": "computadora"
+   }
+  },
+  {
+   "id": "world096",
+   "level": 7,
+   "icon": "📷",
+   "fact": "照相机的镜头把光线聚到感光材料或传感器上。",
+   "terms": {
+    "en": "camera",
+    "zh": "照相机",
+    "ja": "カメラ",
+    "es": "cámara",
+    "fr": "appareil photo",
+    "de": "Kamera",
+    "ko": "카메라"
+   }
+  },
+  {
+   "id": "world097",
+   "level": 8,
+   "icon": "🌍",
+   "fact": "地球自转带来昼夜交替，绕太阳公转一周约为一年。",
+   "terms": {
+    "en": "Earth",
+    "zh": "地球",
+    "ja": "ちきゅう",
+    "es": "Tierra",
+    "fr": "Terre",
+    "de": "Erde",
+    "ko": "지구"
+   }
+  },
+  {
+   "id": "world098",
+   "level": 8,
+   "icon": "🪐",
+   "fact": "土星环由许多冰粒和岩石碎片组成。",
+   "terms": {
+    "en": "Saturn",
+    "zh": "土星",
+    "ja": "どせい",
+    "es": "Saturno",
+    "fr": "Saturne",
+    "de": "Saturn",
+    "ko": "토성"
+   }
+  },
+  {
+   "id": "world099",
+   "level": 8,
+   "icon": "☄️",
+   "fact": "彗星接近太阳时，冰受热会变成气体，形成彗发和尾巴。",
+   "terms": {
+    "en": "comet",
+    "zh": "彗星",
+    "ja": "すいせい",
+    "es": "cometa",
+    "fr": "comète",
+    "de": "Komet",
+    "ko": "혜성"
+   }
+  },
+  {
+   "id": "world100",
+   "level": 8,
+   "icon": "🌌",
+   "fact": "太阳系位于银河系内，银河系中还有大量其他恒星。",
+   "terms": {
+    "en": "Milky Way",
+    "zh": "银河系",
+    "ja": "ぎんがけい",
+    "es": "Vía Láctea",
+    "fr": "Voie lactée",
+    "de": "Milchstraße",
+    "ko": "은하수"
+   }
+  },
+  {
+   "id": "world101",
+   "level": 8,
+   "icon": "🛰️",
+   "fact": "人造卫星可以用来观测天气、通信和导航。",
+   "terms": {
+    "en": "satellite",
+    "zh": "人造卫星",
+    "ja": "じんこうえいせい",
+    "es": "satélite",
+    "fr": "satellite",
+    "de": "Satellit",
+    "ko": "인공위성"
+   }
+  },
+  {
+   "id": "world102",
+   "level": 8,
+   "icon": "🌋",
+   "fact": "地下岩浆喷出地表后称为熔岩。",
+   "terms": {
+    "en": "volcano",
+    "zh": "火山",
+    "ja": "かざん",
+    "es": "volcán",
+    "fr": "volcan",
+    "de": "Vulkan",
+    "ko": "화산"
+   }
+  },
+  {
+   "id": "world103",
+   "level": 8,
+   "icon": "🏜️",
+   "fact": "沙漠的降水量很少，有些沙漠的冬季非常寒冷。",
+   "terms": {
+    "en": "desert",
+    "zh": "沙漠",
+    "ja": "さばく",
+    "es": "desierto",
+    "fr": "désert",
+    "de": "Wüste",
+    "ko": "사막"
+   }
+  },
+  {
+   "id": "world104",
+   "level": 8,
+   "icon": "🏝️",
+   "fact": "岛屿四周有水，可以位于海洋、河流或湖泊中。",
+   "terms": {
+    "en": "island",
+    "zh": "岛屿",
+    "ja": "しま",
+    "es": "isla",
+    "fr": "île",
+    "de": "Insel",
+    "ko": "섬"
+   }
+  },
+  {
+   "id": "world105",
+   "level": 8,
+   "icon": "🏔️",
+   "fact": "许多山脉是地壳长期运动形成的。",
+   "terms": {
+    "en": "mountain range",
+    "zh": "山脉",
+    "ja": "さんみゃく",
+    "es": "cordillera",
+    "fr": "chaîne de montagnes",
+    "de": "Gebirge",
+    "ko": "산맥"
+   }
+  },
+  {
+   "id": "world106",
+   "level": 8,
+   "icon": "🌐",
+   "fact": "地球仪上从北极连到南极的半圆线叫经线。",
+   "terms": {
+    "en": "meridian",
+    "zh": "经线",
+    "ja": "けいせん",
+    "es": "meridiano",
+    "fr": "méridien",
+    "de": "Meridian",
+    "ko": "자오선"
+   }
+  },
+  {
+   "id": "world107",
+   "level": 8,
+   "icon": "🌑",
+   "fact": "朔月时月球朝向地球的一面几乎没有被太阳照亮。",
+   "terms": {
+    "en": "new moon",
+    "zh": "朔月",
+    "ja": "しんげつ",
+    "es": "luna nueva",
+    "fr": "nouvelle lune",
+    "de": "Neumond",
+    "ko": "신월"
+   }
+  },
+  {
+   "id": "world108",
+   "level": 8,
+   "icon": "🌀",
+   "fact": "台风和飓风都是热带气旋，在不同海域有不同称呼。",
+   "terms": {
+    "en": "tropical cyclone",
+    "zh": "热带气旋",
+    "ja": "ねったいていきあつ",
+    "es": "ciclón tropical",
+    "fr": "cyclone tropical",
+    "de": "Tropischer Wirbelsturm",
+    "ko": "열대 저기압"
+   }
+  }
+ ]
+}

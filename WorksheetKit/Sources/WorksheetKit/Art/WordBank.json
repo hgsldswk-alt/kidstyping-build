@@ -1,0 +1,443 @@
+{
+ "version": 1,
+ "groups": [
+  {
+   "id": "en-at",
+   "part": "at",
+   "items": [
+    {
+     "word": "cat",
+     "picture": "🐱",
+     "clue": "I purr.",
+     "keys": "cat"
+    },
+    {
+     "word": "hat",
+     "picture": "🎩",
+     "clue": "On your head.",
+     "keys": "hat"
+    },
+    {
+     "word": "bat",
+     "picture": "🦇",
+     "clue": "I fly by night.",
+     "keys": "bat"
+    },
+    {
+     "word": "mat",
+     "picture": "👟 ▰ 👟",
+     "clue": "Wipe your shoes by the door.",
+     "keys": "mat"
+    },
+    {
+     "word": "rat",
+     "picture": "🐀",
+     "clue": "A big mouse with a long tail.",
+     "keys": "rat"
+    }
+   ]
+  },
+  {
+   "id": "ja-ka",
+   "part": "か",
+   "items": [
+    {
+     "word": "かさ",
+     "picture": "☂️",
+     "clue": "あめの ひに さすよ",
+     "keys": "kasa"
+    },
+    {
+     "word": "かに",
+     "picture": "🦀",
+     "clue": "よこに あるくよ",
+     "keys": "kani"
+    },
+    {
+     "word": "かぎ",
+     "picture": "🔑",
+     "clue": "ドアを あけるよ",
+     "keys": "kagi"
+    },
+    {
+     "word": "かめ",
+     "picture": "🐢",
+     "clue": "こうらを せおうよ",
+     "keys": "kame"
+    },
+    {
+     "word": "かば",
+     "picture": "🦛",
+     "clue": "おおきな くち",
+     "keys": "kaba"
+    },
+    {
+     "word": "かご",
+     "picture": "🧺",
+     "clue": "くだものを いれるよ",
+     "keys": "kago"
+    }
+   ]
+  },
+  {
+   "id": "en-an",
+   "part": "an",
+   "items": [
+    {
+     "word": "fan",
+     "picture": "🪭",
+     "clue": "Wave me to cool down.",
+     "keys": "fan"
+    },
+    {
+     "word": "man",
+     "picture": "👨",
+     "clue": "A grown-up boy.",
+     "keys": "man"
+    },
+    {
+     "word": "pan",
+     "picture": "🍳",
+     "clue": "Fry an egg in me.",
+     "keys": "pan"
+    },
+    {
+     "word": "can",
+     "picture": "🥫",
+     "clue": "Beans come in one.",
+     "keys": "can"
+    },
+    {
+     "word": "van",
+     "picture": "🚐",
+     "clue": "A boxy vehicle for people or parcels.",
+     "keys": "van"
+    }
+   ]
+  },
+  {
+   "id": "ja-ku",
+   "part": "く",
+   "items": [
+    {
+     "word": "くま",
+     "picture": "🐻",
+     "clue": "はちみつが すき",
+     "keys": "kuma"
+    },
+    {
+     "word": "くつ",
+     "picture": "👟",
+     "clue": "あしに はくよ",
+     "keys": "kutsu"
+    },
+    {
+     "word": "くり",
+     "picture": "🌰",
+     "clue": "あきの きのみ",
+     "keys": "kuri"
+    },
+    {
+     "word": "くも",
+     "picture": "☁️",
+     "clue": "そらに うかぶよ",
+     "keys": "kumo"
+    },
+    {
+     "word": "くち",
+     "picture": "👄",
+     "clue": "ごはんを たべるよ",
+     "keys": "kuchi"
+    }
+   ]
+  },
+  {
+   "id": "en-og",
+   "part": "og",
+   "items": [
+    {
+     "word": "dog",
+     "picture": "🐶",
+     "clue": "I bark.",
+     "keys": "dog"
+    },
+    {
+     "word": "log",
+     "picture": "🪵",
+     "clue": "A piece of a tree.",
+     "keys": "log"
+    },
+    {
+     "word": "frog",
+     "picture": "🐸",
+     "clue": "I hop by the pond.",
+     "keys": "frog"
+    },
+    {
+     "word": "hog",
+     "picture": "🐖",
+     "clue": "Another word for a pig.",
+     "keys": "hog"
+    },
+    {
+     "word": "fog",
+     "picture": "🌫️",
+     "clue": "A cloud near the ground.",
+     "keys": "fog"
+    }
+   ]
+  },
+  {
+   "id": "ja-ha",
+   "part": "は",
+   "items": [
+    {
+     "word": "はな",
+     "picture": "🌷",
+     "clue": "きれいに さくよ",
+     "keys": "hana"
+    },
+    {
+     "word": "はし",
+     "picture": "🥢",
+     "clue": "ふたつで ごはんを つかむよ",
+     "keys": "hashi"
+    },
+    {
+     "word": "はち",
+     "picture": "🐝",
+     "clue": "みつを あつめるよ",
+     "keys": "hachi"
+    },
+    {
+     "word": "はた",
+     "picture": "🚩",
+     "clue": "かぜに ゆれるよ",
+     "keys": "hata"
+    },
+    {
+     "word": "はこ",
+     "picture": "📦",
+     "clue": "にもつを いれるよ",
+     "keys": "hako"
+    }
+   ]
+  },
+  {
+   "id": "en-ock",
+   "part": "ock",
+   "items": [
+    {
+     "word": "lock",
+     "picture": "🔒",
+     "clue": "Open me with a key.",
+     "keys": "lock"
+    },
+    {
+     "word": "clock",
+     "picture": "🕒",
+     "clue": "I tell time.",
+     "keys": "clock"
+    },
+    {
+     "word": "sock",
+     "picture": "🧦",
+     "clue": "Wear one on each foot.",
+     "keys": "sock"
+    },
+    {
+     "word": "block",
+     "picture": "🧱",
+     "clue": "Build a tower with one more.",
+     "keys": "block"
+    },
+    {
+     "word": "rock",
+     "picture": "🪨",
+     "clue": "A hard stone.",
+     "keys": "rock"
+    }
+   ]
+  },
+  {
+   "id": "ja-u",
+   "part": "う",
+   "items": [
+    {
+     "word": "うし",
+     "picture": "🐄",
+     "clue": "ミルクを くれるよ",
+     "keys": "ushi"
+    },
+    {
+     "word": "うま",
+     "picture": "🐴",
+     "clue": "せなかに のれるよ",
+     "keys": "uma"
+    },
+    {
+     "word": "うみ",
+     "picture": "🌊",
+     "clue": "なみが くるよ",
+     "keys": "umi"
+    },
+    {
+     "word": "うた",
+     "picture": "🎤",
+     "clue": "こえで メロディーを つくるよ",
+     "keys": "uta"
+    },
+    {
+     "word": "うで",
+     "picture": "💪",
+     "clue": "かたから てまで",
+     "keys": "ude"
+    }
+   ]
+  },
+  {
+   "id": "en-ip",
+   "part": "ip",
+   "items": [
+    {
+     "word": "lip",
+     "picture": "👄",
+     "clue": "Above or below your teeth.",
+     "keys": "lip"
+    },
+    {
+     "word": "ship",
+     "picture": "🚢",
+     "clue": "A very big boat.",
+     "keys": "ship"
+    },
+    {
+     "word": "clip",
+     "picture": "📎",
+     "clue": "I hold papers together.",
+     "keys": "clip"
+    },
+    {
+     "word": "drip",
+     "picture": "💧",
+     "clue": "One drop from a tap.",
+     "keys": "drip"
+    },
+    {
+     "word": "zip",
+     "picture": "🤐",
+     "clue": "Close a jacket with a sliding fastener.",
+     "keys": "zip"
+    }
+   ]
+  },
+  {
+   "id": "ja-i",
+   "part": "い",
+   "items": [
+    {
+     "word": "いぬ",
+     "picture": "🐶",
+     "clue": "ワンワンと なくよ",
+     "keys": "inu"
+    },
+    {
+     "word": "いえ",
+     "picture": "🏠",
+     "clue": "ただいま、と かえる ところ",
+     "keys": "ie"
+    },
+    {
+     "word": "いす",
+     "picture": "🪑",
+     "clue": "すわるよ",
+     "keys": "isu"
+    },
+    {
+     "word": "いと",
+     "picture": "🧵",
+     "clue": "はりに とおすよ",
+     "keys": "ito"
+    },
+    {
+     "word": "いし",
+     "picture": "🪨",
+     "clue": "かたい かたまり",
+     "keys": "ishi"
+    }
+   ]
+  },
+  {
+   "id": "en-all",
+   "part": "all",
+   "items": [
+    {
+     "word": "ball",
+     "picture": "⚽",
+     "clue": "Kick it into the goal.",
+     "keys": "ball"
+    },
+    {
+     "word": "wall",
+     "picture": "🧱",
+     "clue": "The side of a room.",
+     "keys": "wall"
+    },
+    {
+     "word": "tall",
+     "picture": "🦒",
+     "clue": "A giraffe is very ...",
+     "keys": "tall"
+    },
+    {
+     "word": "small",
+     "picture": "🐁",
+     "clue": "The opposite of big.",
+     "keys": "small"
+    },
+    {
+     "word": "fall",
+     "picture": "🍂",
+     "clue": "The season after summer.",
+     "keys": "fall"
+    }
+   ]
+  },
+  {
+   "id": "ja-ko",
+   "part": "こ",
+   "items": [
+    {
+     "word": "こま",
+     "picture": "🌀",
+     "clue": "くるくる まわす おもちゃ",
+     "keys": "koma"
+    },
+    {
+     "word": "こめ",
+     "picture": "🌾",
+     "clue": "たくと ごはんに なるよ",
+     "keys": "kome"
+    },
+    {
+     "word": "こえ",
+     "picture": "🗣️",
+     "clue": "はなすと でるよ",
+     "keys": "koe"
+    },
+    {
+     "word": "こや",
+     "picture": "🛖",
+     "clue": "ちいさな たてもの",
+     "keys": "koya"
+    },
+    {
+     "word": "こい",
+     "picture": "🎏",
+     "clue": "ごがつの のぼりの さかな",
+     "keys": "koi"
+    }
+   ]
+  }
+ ]
+}
